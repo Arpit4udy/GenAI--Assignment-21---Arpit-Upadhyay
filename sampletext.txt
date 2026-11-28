@@ -1,0 +1,8 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with a generative language model. Instead of
+answering only from learned parameters, the system first searches a knowledge source for relevant information and
+supplies selected passages to the model as context.
+A typical request follows this sequence: a user asks a question, the system retrieves relevant document chunks, the
+chunks are assembled into a prompt, and a language model generates an answer grounded in the supplied context. A
+well-designed system can also cite its sources.
+RAG is useful when information is private, domain-specific, frequently updated, or too large to fit into a prompt.
+Examples include company policies, technical manuals, research papers, and product documentation.
